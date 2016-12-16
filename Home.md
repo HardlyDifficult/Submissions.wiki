@@ -11,4 +11,4 @@ Google Drive: https://drive.google.com/open?id=0B2bFgoFxZ-alWWQyX1NGMmJRUDQ
 
 About belts: http://pastebin.com/QpX2gu21
 
-[[Credits]]
+Credits
