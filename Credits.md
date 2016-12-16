@@ -1,4 +1,3 @@
-# These wonderful people have helped make this thing
 Please do add yourself and others as things come up.  
 
 ### Hufo_
