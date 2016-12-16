@@ -2,7 +2,7 @@
 
 **Project Management**
 - [Trello](https://trello.com/b/Qnl7veq7/belts)
-- [Google Drive](https://trello.com/b/Qnl7veq7/belts)
+- [Google Drive](https://drive.google.com/open?id=0B2bFgoFxZ-alWWQyX1NGMmJRUDQ)
 
 **Contributing**
 - [[TODO: How to contribute|How-to-Contribute]]
