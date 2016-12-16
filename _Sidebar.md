@@ -1,4 +1,4 @@
-**[[Credits]]**
+## [[Credits]]
 
 **Project Management**
 - [TODO: Link to Trello](https://TODO)
