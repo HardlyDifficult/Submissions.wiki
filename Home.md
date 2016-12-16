@@ -1,6 +1,4 @@
-Welcome to the factory wiki!
-
-
+# Welcome to the factory wiki!
 
 Code: https://gitlab.com/HD-source/HD-Games
 
