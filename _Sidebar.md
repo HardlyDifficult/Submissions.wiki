@@ -6,7 +6,8 @@
 **Contributing**
 - [[TODO: How to contribute|How-to-Contribute]]
 - [[TODO: Submitting Bugs and Suggestions|Submitting-Bugs-and-Suggestions]]
-- [[TODO: Code Organization|Code-Organization]]
+- [[TODO: Project Organization|Project-Organization]]
+- [[TODO: Asset Guidelines|Asset-Guidelines]]
 - [[TODO: Coding Guidelines|Coding-Guidelines]]
 
 **Documentation**
