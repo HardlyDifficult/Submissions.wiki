@@ -1,2 +1,2 @@
-[[Home]]
-[[Credits]]
+- [[Home]]
+- [[Credits]]
