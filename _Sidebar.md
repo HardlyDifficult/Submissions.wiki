@@ -1,7 +1,7 @@
 ### [[Credits]]
 
 **Project Management**
-- [TODO: Link to Trello](https://TODO)
+- [Trello](https://trello.com/b/Qnl7veq7/belts)
 
 **Contributing**
 - [[TODO: How to contribute|How-to-Contribute]]
