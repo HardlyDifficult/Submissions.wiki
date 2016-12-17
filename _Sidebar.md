@@ -6,11 +6,11 @@
 - [Google Drive](https://drive.google.com/open?id=0B2bFgoFxZ-alWWQyX1NGMmJRUDQ)
 
 **Contributing**
-- [[TODO: How to contribute|How-to-Contribute]]
-- [[TODO: Submitting Bugs and Suggestions|Submitting-Bugs-and-Suggestions]]
-- [[TODO: Project Organization|Project-Organization]]
-- [[TODO: Asset Guidelines|Asset-Guidelines]]
-- [[TODO: Coding Guidelines|Coding-Guidelines]]
+- [[How to contribute|How-to-Contribute]]
+- [[Submitting Bugs and Suggestions|Submitting-Bugs-and-Suggestions]]
+- [[Project Organization|Project-Organization]]
+- [[Asset Guidelines|Asset-Guidelines]]
+- [[Coding Guidelines|Coding-Guidelines]]
 
 **Documentation**
 - [[About Belts|About-Belts]]
