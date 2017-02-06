@@ -2,6 +2,7 @@
  * Left click to select / deselect
  * Esc to deselect all
  * Delete to delete selected items
+ * TODO: Hover color 
  * Box select multiple items
   * TODO: Click will deselect and then drag a little will select again.. this creates a flashing effect
   * TODO: Right click to cancel.
