@@ -5,7 +5,9 @@
   * TODO: Hover color 
   * Box select multiple items
     * TODO: Render box.
-    * TODO: Ctrl to add / remove from selection list (Ctrl box select to invert current selection state, Shift to add)
+    * TODO: Shift to add item or box (if I box, the previously selected items never deselect)
+    * TODO: Ctrl to invert the previously selected state
+    * TODO: Alt to remove item or box
 * Placement State
   * Left click down to start placing
   * Drag to place items in a line
