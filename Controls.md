@@ -4,7 +4,6 @@
  * Delete to delete selected items
  * TODO: Hover color 
  * Box select multiple items
-        * TODO: Click will deselect and then drag a little will select again.. this creates a flashing effect
         * TODO: Right click to cancel.
         * TODO: Render box.
         * TODO: When an item is added by the box, shrinking the size of the box should remove the selection.
