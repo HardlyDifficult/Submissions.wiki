@@ -2,7 +2,7 @@
   * Left click to select / deselect an item or to box select items
     * Hold Alt to deselect item(s)
     * Shift to add item(s)
-    * TODO: Ctrl to invert the previously selected state
+    * Ctrl to invert selection(s)
   * Esc or Right click to deselect all
   * Delete to delete selected items
   * TODO: OnHover, color items a bit (or something to help indicate which tile your over)
