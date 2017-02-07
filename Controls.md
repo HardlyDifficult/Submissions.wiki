@@ -7,9 +7,6 @@
   * Delete to delete selected items
   * TODO: OnHover, color items a bit (or something to help indicate which tile your over)
   * Render box for box selection
-    * TODO: Hide box when left button goes up
-    * TODO: Need to offset and scale based on the yHeight
-    * TODO: Currently sizing to the midpoint of each cell, should bound the cells.
 * Placement State
   * Left click down to start placing
   * Drag to place items in a line
