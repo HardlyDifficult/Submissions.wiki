@@ -5,7 +5,7 @@ A complete and playable game, yet as simple and small as possible.  The game may
 
 **Elevator pitch**
 
-Run a warehouse, maximize profits.
+Warehouse tycoon, import/export... maximize profits.
 
 
 **Game Play**
