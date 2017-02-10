@@ -1,6 +1,6 @@
 # Welcome to the factory wiki!
 
-This game is still very much a work in progress.  We are starting by aiming for a playable MVP.  See [MVP].
+This game is still very much a work in progress.  We are starting by aiming for a playable MVP.  See [[MVP]].
 
 Code: https://gitlab.com/HD-source/HD-Games
  * For HardlyDifficult subscribers only, connect your account at http://collab.hardlydifficult.com via the 'Profile'
