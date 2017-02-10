@@ -1,6 +1,6 @@
 # Welcome to the factory wiki!
 
-We are still working out what the game will become.  At the moment, we are focusing on a high performance track system which moves products down a path... like a conveyor belt.  Inspired by Factorio, we are creating a way to efficiently move thousands of products around a factory. 
+This game is still very much a work in progress.  We are starting by aiming for a playable MVP.  See [MVP].
 
 Code: https://gitlab.com/HD-source/HD-Games
  * For HardlyDifficult subscribers only, connect your account at http://collab.hardlydifficult.com via the 'Profile'
