@@ -32,5 +32,6 @@ Order bulk inventory, expand your selection, and fulfill customer orders as they
 
 **Non-goals**
 
+* Interface for modders to add new product types
 * Human/robot entities
 * Belt merge, sorts or splits
