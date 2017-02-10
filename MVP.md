@@ -1,10 +1,10 @@
-Elevator pitch
+*Elevator pitch*
 Run a warehouse, maximize profits.
 
-Game Play
+*Game Play*
 Order bulk inventory, expand your selection, and fulfill customer orders as they come in.  Keep customer's happy with Free Two-Minute delivery.  
 
-Features
+*Features*
 * Imports (buy in bulk, a stack appears and then you pick em off)
   * Click an empty slot to place an order
 * Exports (immediately turn into cash)
@@ -20,10 +20,10 @@ Features
    * Selection: More variety leads to more customers and more orders per customer.
 
 
-Mechanics
+*Mechanics*
 * [[Controls]]
 
 
-Non-goals
+*Non-goals*
 * Human/robot entities
 * Belt merge, sorts or splits
