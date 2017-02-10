@@ -20,6 +20,8 @@ Features
    * Selection: More variety leads to more customers and more orders per customer.
 
 
+Mechanics
+* [[Controls]]
 
 
 Non-goals
