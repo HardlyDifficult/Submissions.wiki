@@ -1,3 +1,8 @@
+** Goal **
+
+A complete and playable game, yet as simple and small as possible.  The game may not be much fun, but it should have all the core components expected (e.g. progression).  This is meant to be a base we can then build on.  Anything more than what's needed for this simple game should be backlogged for later.
+
+
 **Elevator pitch**
 
 Run a warehouse, maximize profits.
