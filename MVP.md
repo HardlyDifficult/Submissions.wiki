@@ -15,10 +15,9 @@ Order bulk inventory, expand your selection, and fulfill customer orders as they
 
 **Features**
 
-* Imports (buy in bulk, a stack appears and then you pick em off)
-  * Click an empty slot to place an order
-* Exports (immediately turn into cash)
-  * Any export slot can take items to sell
+* Import Slot (buy in bulk, a stack appears and then you pick em off)
+  * Click to place an order
+* Export Slot (immediately turn into cash)
 * Money management (belts, storage, and products costs money)
 * 1 Belt type
 * 1 Storage system (place and then configure eligible inputs)
