@@ -1,6 +1,6 @@
 * All States
-  * On Hover change color (to be used for displaying UI later)
-* Selection State
+  * TODO: On Hover change color (to be used for displaying UI later)
+* TODO: Selection State
   * Left click to select / deselect an item or to box select items
     * Hold Alt to deselect item(s)
     * Shift to add item(s)
@@ -11,6 +11,7 @@
 * Placement State
   * Left click down to start placing
   * Drag to place items in a line
-  * Right click to cancel
+  * TODO: Right click to cancel
   * Left click up to finalize placement
   * TODO: Esc to get out of placement mode
+  * R to rotate
