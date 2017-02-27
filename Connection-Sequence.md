@@ -14,8 +14,6 @@ An example sequence for connections and 'ghost' objects.
 * Belt: Update model for construction
 * Human: Complete construction
 * GameObject: Destroy construction and ghost models
-* GameObject: Clone's transform
-* Nodes: Clear then rebuild connections
-* Node: Update state
+* GameObject: Clone's transform and nodes statuses
 * GameObject: Update model (final state)
 
