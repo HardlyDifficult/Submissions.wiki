@@ -10,7 +10,7 @@ An example sequence for connections and 'ghost' objects.
 * Node: Update state
 * Belt: Update model
 * Human: Start construction
-* GameObject: Clear 'real' connections (via GameObjectNodes, then to Node state)
+* GameObject: Disable current logic
 * Belt: Update model for construction
 * Human: Complete construction
 * GameObject: Destroy construction and ghost models
