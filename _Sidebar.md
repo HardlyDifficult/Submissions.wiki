@@ -12,6 +12,3 @@
 - [[Asset Guidelines|Asset-Guidelines]]
 - [[Coding Guidelines|Coding-Guidelines]]
 - [[Game Name Suggestions|Game-Name]]
-
-**Documentation**
-- [[About Belts|About-Belts]]
