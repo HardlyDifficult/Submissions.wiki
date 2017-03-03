@@ -1,5 +1,4 @@
 ### [[Home]]
-### [[Credits]]
 
 **Project Management**
 - [Trello](https://trello.com/b/Qnl7veq7/belts)
@@ -11,3 +10,4 @@
 - [[Asset Guidelines|Asset-Guidelines]]
 - [[Coding Guidelines|Coding-Guidelines]]
 - [[Game Name Suggestions|Game-Name]]
+- [[Credits]]
