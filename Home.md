@@ -4,13 +4,7 @@ This game is still very much a work in progress.  We are starting by aiming for 
 
 **See [[MVP]]**.
 
-
-
-
-Code: https://gitlab.com/HD-source/HD-Games
- * For HardlyDifficult subscribers only, connect your account at http://collab.hardlydifficult.com via the 'Profile'
- * To test, you must first open HD-Games.sln and build.  Then Unity should be able to play.
- * Key projects: FactoryGameLogic, GameEngine, FactoryGameEditor, and UnityFactory.
+[[View the Source]]
 
 These are our Game Ideas: https://drive.google.com/drive/u/0/folders/0B2bFgoFxZ-alWWQyX1NGMmJRUDQ
 
