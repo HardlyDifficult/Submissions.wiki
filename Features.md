@@ -6,4 +6,5 @@
 * Shelves, stack by product size
 * Picker, filter product type / fulfill orders
 * Order generation RNG
+* 5 product types
 * [[Controls]]
