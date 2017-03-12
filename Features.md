@@ -1,5 +1,7 @@
 **Features**
 
+See https://www.youtube.com/watch?v=uD2ECYmK1q4 for an overview of where we are.
+
 * Imports, Exports
 * Money management (basic)
 * Belts, multiple speeds / corners
