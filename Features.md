@@ -8,3 +8,5 @@
 * Order generation RNG
 * 5 product types
 * [[Controls]]
+* Speed controls
+* Save/Load
