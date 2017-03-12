@@ -1,6 +1,6 @@
 # Welcome to the unnamed factory game wiki!
 
-This game is still very much a work in progress.  We are starting by aiming for a playable [[MVP]].
+This game is still very much a work in progress.  We are starting by aiming for a playable [[Features]].
 
 [[View the Source]]
 
