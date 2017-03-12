@@ -10,3 +10,6 @@
 * [[Controls]]
 * Speed controls
 * Save/Load
+
+**New since last video blog**
+* Auto save
