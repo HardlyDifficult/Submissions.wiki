@@ -1,0 +1,9 @@
+**Features**
+
+* Imports, Exports
+* Money management (basic)
+* Belts, multiple speeds / corners
+* Shelves, stack by product size
+* Picker, filter product type / fulfill orders
+* Order generation RNG
+* [[Controls]]
