@@ -1,5 +1,7 @@
 All contributions must be Free For Commercial Use.  Please include a license with each of your submissions.  If everything is original and made by you, I suggest using the MIT license below copied below.  If anything from a third party is included, please state the source of each asset used with link so we can track and confirm the license.
 
+Please don't submit anything made with student licenses, trial software (or pirated copies of course).
+
 If you have questions, ask in chat or on Discord!
 
 
