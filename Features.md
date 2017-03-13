@@ -17,3 +17,4 @@ See https://www.youtube.com/watch?v=uD2ECYmK1q4 for an overview of where we are.
 * Auto save
 * Improved construction visuals and mechanics
 * Improved rotation
+* Belt loops are now possible
