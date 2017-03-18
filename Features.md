@@ -1,6 +1,6 @@
 **Features**
 
-See https://www.youtube.com/watch?v=uD2ECYmK1q4 for an overview of where we are.
+See https://youtu.be/xqSSncBOwkc for an overview of where we are.
 
 * Imports, Exports
 * Money management (basic)
@@ -11,8 +11,9 @@ See https://www.youtube.com/watch?v=uD2ECYmK1q4 for an overview of where we are.
 * 5 product types
 * [[Controls]]
 * Speed controls
-
-**New since last video blog**
 * Save/Load
 * Improved construction and rotation
 * Belt loops are now possible
+
+**New since last video blog**
+* ...
