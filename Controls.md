@@ -12,5 +12,5 @@
   * Drag to place items in a line
   * Right click to cancel
   * Left click up to finalize placement
-  * TODO: Esc to get out of placement mode
+  * Esc to get out of placement mode
   * R to rotate
