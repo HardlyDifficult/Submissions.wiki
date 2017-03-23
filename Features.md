@@ -16,4 +16,6 @@ See https://youtu.be/xqSSncBOwkc for an overview of where we are.
 * Belt loops are now possible
 
 **New since last video blog**
-* Better looking ghosts
+* Better looking ghosts and arrows
+* Performance (mostly render)
+* Camera controller
