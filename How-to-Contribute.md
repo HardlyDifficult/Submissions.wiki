@@ -6,8 +6,8 @@ If you have questions, ask in chat or on Discord!
 
 
 All submissions must be made to GitHub: https://github.com/hardlydifficult/factory
-* Click 'Fork'.  This creates an area you have permissions for (e.g. https://github.com/<your name here>/factory)
-* Click 'Create new File' and create <your twitch name>/Credits.txt.  Include the details (e.g. name/website) that you would want in the credits screen.
+* Click 'Fork'.  This creates an area you have permissions for (e.g. https://github.com/[your name here]/factory)
+* Click 'Create new File' and create [your twitch name]/Credits.txt.  Include the details (e.g. name/website) that you would want in the credits screen.
 * Click 'Upload files' (or use a GIT client).  Please organize in folders, etc as appropriate.  Commit directly to the master branch (the default).
 * Upload a license for the content you submit under your folder.
 * Once ready (either content or updated content), click "New Pull Request".  In the comments describe what changed (if art, maybe include a screenshot).  Please also reference the license again (e.g. "content included in the submission is available under the MIT license, see license.txt")
