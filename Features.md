@@ -19,3 +19,4 @@ See https://youtu.be/xqSSncBOwkc for an overview of where we are.
 * Better looking ghosts and arrows
 * Performance (mostly render)
 * Camera controller
+* Start on a story
