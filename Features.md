@@ -20,6 +20,7 @@ Dev log of what we have so far: https://youtu.be/0TdVy_DG3SU (recorded march 24)
 * Start on a story (FOOD)
 
 **New since last video blog**
+* Pizza Pizza
 * Culling (but buggy with products)
 * Improved save/load (a lil more to do)
 * Camera controls (but buggy with time and when zooming close)
