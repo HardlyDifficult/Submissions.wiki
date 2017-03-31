@@ -18,10 +18,7 @@ Dev log of what we have so far: https://youtu.be/0TdVy_DG3SU (recorded march 24)
 * Performance (mostly render)
 * Camera controller
 * Start on a story (FOOD)
+* Culling (but buggy with products)
 
 **New since last video blog**
-* Pizza Pizza
-* Culling (but buggy with products)
-* Improved save/load (a lil more to do)
-* Camera controls (smoother but crazy but buggy with time and when zooming close)
-* Perf retested at 11x (non instanced) - 25x (instanced)
+* 
