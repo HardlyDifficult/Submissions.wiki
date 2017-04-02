@@ -21,4 +21,4 @@ Dev log of what we have so far: https://youtu.be/0TdVy_DG3SU (recorded march 24)
 * Culling (but buggy with products)
 
 **New since last video blog**
-* 
+* Product culling
