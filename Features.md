@@ -8,7 +8,7 @@ Dev log of what we have so far: https://youtu.be/50aVoax_oTE (recorded march 31)
 * Shelves, stack by product size
 * Picker, filter product type / fulfill orders
 * Order generation RNG
-* 5 product types
+* Various product types
 * [[Controls]]
 * Speed controls
 * Save/Load
@@ -21,3 +21,5 @@ Dev log of what we have so far: https://youtu.be/50aVoax_oTE (recorded march 31)
 
 **New since last video blog**
 * Product culling
+* Camera vs Time
+* 
