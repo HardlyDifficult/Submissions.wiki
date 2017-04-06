@@ -1,6 +1,6 @@
 **Features**
 
-Dev log of what we have so far: https://youtu.be/0TdVy_DG3SU (recorded march 24) for an overview of where we are.
+Dev log of what we have so far: https://youtu.be/50aVoax_oTE (recorded march 31) for an overview of where we are.
 
 * Imports, Exports
 * Money management (basic)
