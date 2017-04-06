@@ -15,10 +15,9 @@ Dev log of what we have so far: https://youtu.be/50aVoax_oTE (recorded march 31)
 * Improved construction and rotation
 * Belt loops are now possible
 * Better looking ghosts and arrows
-* Performance (mostly render)
 * Camera controller
 * Start on a story (FOOD)
-* Culling (but buggy with products)
+* Culling 
 
 **New since last video blog**
 * Product culling
