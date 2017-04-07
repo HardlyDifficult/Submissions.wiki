@@ -21,5 +21,5 @@ Dev log of what we have so far: https://youtu.be/50aVoax_oTE (recorded march 31)
 
 **New since last video blog**
 * Product culling
-* Camera vs Time
+* Camera (time and zoom)
 * Custom render speed/color wonkeyness
