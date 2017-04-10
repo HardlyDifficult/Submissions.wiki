@@ -2,7 +2,7 @@
 
 This game is still very much a work in progress.  See [[Features]] for more on what we have so fare.
 
-[[View the Source]]
+[[View the Source]] (and Test Build)
 
 Please chime in if you have suggestions or would like to help.  Overtime we'll make it easier to join in.
 
