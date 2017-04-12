@@ -9,7 +9,7 @@ Steps for making pizza
   * Let rise for 45 mins
 * Step 3 - back to work
   * Prepare pie (flatten dough)
-  * Add toppings (cheese, sause)
+  * Add toppings (cheese, sauce)
   * Put in oven
 * Step 4 - cook
   * Cook 20 mins
