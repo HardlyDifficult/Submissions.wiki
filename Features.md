@@ -20,7 +20,5 @@ Dev log of what we have so far: https://youtu.be/50aVoax_oTE (recorded march 31)
 * Culling 
 
 **New since last video blog**
-* Product culling
-* Camera (time and zoom)
-* Custom render speed/color wonkeyness
-* Delete requires a worker
+* Worker entities
+* 
