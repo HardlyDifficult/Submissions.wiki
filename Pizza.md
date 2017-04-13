@@ -8,6 +8,7 @@ Visuals:
 * Fridge
 * Pizza toppings (?)
 * Pizza box
+* Pizza shop - walk up counter style
 
 Steps for making pizza
 * Prepare yeast (Get stuff, set on counter, wait)
