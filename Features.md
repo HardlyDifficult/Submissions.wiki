@@ -21,4 +21,4 @@ Dev log of what we have so far: https://youtu.be/50aVoax_oTE (recorded march 31)
 
 **New since last video blog**
 * Worker entities
-* 
+* Outlined pizza cooking
