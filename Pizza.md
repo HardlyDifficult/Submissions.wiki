@@ -1,3 +1,14 @@
+Visuals:
+* Counter
+* Sink
+* Oven
+* Character
+* Bowl for yeast to prep
+* Dough (want to try shaders)
+* Fridge
+* Pizza toppings (?)
+* Pizza box
+
 Steps for making pizza
 * Prepare yeast (Get stuff, set on counter, wait)
   * Warm water + yeast for 10 mins
