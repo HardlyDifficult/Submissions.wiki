@@ -1,7 +1,7 @@
 Steps for making pizza
-* Prepare yeast
+1. Prepare yeast
   * Warm water + yeast for 10 mins
-* get to work (stand at counter, play animation)
+1. get to work (stand at counter, play animation)
   * Mix flour, salt, shortening, yeast
   * Kneed 8 mins
   * Coat with oil in bowl?
