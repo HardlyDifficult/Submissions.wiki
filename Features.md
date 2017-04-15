@@ -18,7 +18,9 @@ Dev log of what we have so far: https://youtu.be/50aVoax_oTE (recorded march 31)
 * Camera controller
 * Start on a story (FOOD)
 * Culling 
-
-**New since last video blog**
 * Worker entities
 * Outlined pizza cooking
+
+**New since last video blog**
+* Shader magic for dough
+* 
