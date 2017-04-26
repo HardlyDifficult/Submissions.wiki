@@ -5,6 +5,9 @@ Please don't submit anything made with student licenses, trial software (or pira
 If you have questions, ask in chat or on Discord!
 
 
+How-to GIT video: https://www.dropbox.com/s/ducmblu3kj3b9x9/2017-04-26_23-18-26.mp4?dl=0
+
+
 All submissions must be made to GitHub: https://github.com/hardlydifficult/factory
 * Click 'Fork'.  This creates an area you have permissions for (e.g. https://github.com/[your name here]/factory)
 * Click 'Create new File' and create [your twitch name]/Credits.txt.  Include the details (e.g. name/website) that you would want in the credits screen.
