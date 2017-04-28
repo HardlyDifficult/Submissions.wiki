@@ -23,4 +23,5 @@ Dev log of what we have so far: https://youtu.be/50aVoax_oTE (recorded march 31)
 
 **New since last video blog**
 * Shader magic for dough
+* Recipes can be processed by many workers in parrell
 * 
