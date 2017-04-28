@@ -1,6 +1,6 @@
 **Features**
 
-Dev log of what we have so far: https://youtu.be/50aVoax_oTE (recorded march 31) for an overview of where we are.
+Dev log of what we have so far: https://youtu.be/CGdP4aDj5VA (recorded April 28) for an overview of where we are.
 
 * Imports, Exports
 * Money management (basic)
@@ -20,8 +20,8 @@ Dev log of what we have so far: https://youtu.be/50aVoax_oTE (recorded march 31)
 * Culling 
 * Worker entities
 * Outlined pizza cooking
-
-**New since last video blog**
 * Shader magic for dough & some kitchen art / character art
 * Recipes can be processed by many workers in parrell
-* 
+
+**New since last video blog**
+* Pizza by the slice 
