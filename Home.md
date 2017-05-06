@@ -7,3 +7,8 @@ This game is still very much a work in progress.  See [[Features]] for more on w
 Please chime in if you have suggestions or would like to help.  Overtime we'll make it easier to join in.
 
 Don't forget to visit us on Twitch to see how the game is made: https://www.twitch.tv/hardlydifficult
+
+
+Design docs:
+* Current Design Doc: https://docs.google.com/document/d/1OByq3hn8y3uXgSqt-EByhrCR8kiOKB6kbZkjbJDeF-0/edit
+* https://docs.google.com/document/d/1-CRjcGhLi2M1lGkD_b4yCGljW33xbiSbpOQlHmZlxtY/edit?usp=sharing
