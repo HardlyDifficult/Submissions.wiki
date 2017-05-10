@@ -4,6 +4,8 @@ This game is still very much a work in progress.  See [[Features]] for more on w
 
 [[View the Source]] (and Test Build)
 
+[Dev Blog](https://www.youtube.com/playlist?list=PLD_n_feSn9l1Ab0WZcdHNxPr5t88-ySqM)
+
 Please chime in if you have suggestions or would like to help.  Overtime we'll make it easier to join in.
 
 Don't forget to visit us on Twitch to see how the game is made: https://www.twitch.tv/hardlydifficult
