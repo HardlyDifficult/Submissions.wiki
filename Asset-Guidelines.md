@@ -9,8 +9,8 @@ If you are using Blender, please export models with these settings:
   * Anywhere entities will walk (i.e. hallway, stairs, doorway) must be 2 (or more) grid cells wide. Try to center the grid cells through the path / door.
   * Walls / anything which blocks a straight path must be at least one cell wide.  
 
-http://i.imgur.com/6upAVXl.png
-http://i.imgur.com/28w5RGM.png
+![StairsTop](http://i.imgur.com/6upAVXl.png)
+![StairsBottom](http://i.imgur.com/28w5RGM.png)
 
 * Everything is positioned within the grid and there are no dupes allowed within a single cell, multi-cell structures are okay (like a 2x2).  You can also be offset from the center of a grid cell.
 
