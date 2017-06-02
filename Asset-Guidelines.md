@@ -15,3 +15,10 @@ If you are using Blender, please export models with these settings:
 * Everything is positioned within the grid and there are no dupes allowed within a single cell, multi-cell structures are okay (like a 2x2).  You can also be offset from the center of a grid cell.
 
 If any of these rules are too restricting, let me know.  There are always more options...
+
+
+
+
+Inspiration
+![Bob](https://i1.wp.com/cdn0.dailydot.com/uploaded/images/original/2016/5/25/poutine_on_the_ritz.png)
+![Bob](https://19818-presscdn-pagely.netdna-ssl.com/wp-content/uploads/766/b4/shake_your_honeymaker.png)
