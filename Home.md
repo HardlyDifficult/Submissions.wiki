@@ -1,20 +1,5 @@
 # Welcome to the unnamed factory game wiki!
 
-    void Update_Animation(
-    bool shouldFreeze = false)
-  {
-    if(animator.isActiveAndEnabled == false)
-    {
-      return;
-    }
-
-    animator.SetFloat("Speed", shouldFreeze ? 0 : player.myBody.velocity.magnitude);
-    animator.SetBool("isGrounded", shouldFreeze ? false : player.feet.isGrounded);
-    animator.SetBool("isClimbing", shouldFreeze ? false : player.ladderMovement.isOnLadder);
-    animator.SetBool("hasWeapon", shouldFreeze ? false : player.currentWeapon != null);
-  }
-
-
 This game is still very much a work in progress.  See [[Features]] for more on what we have so fare.
 
 [[View the Source]] (and Test Build)
