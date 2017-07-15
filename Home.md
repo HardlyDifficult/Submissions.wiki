@@ -1,6 +1,6 @@
 # Welcome to the unnamed factory game wiki!
 
-void Update_Animation(
+    void Update_Animation(
     bool shouldFreeze = false)
   {
     if(animator.isActiveAndEnabled == false)
