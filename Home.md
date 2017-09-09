@@ -1,16 +1,43 @@
-# Welcome to the unnamed factory game wiki!
+All contributions must be Free For Commercial Use.  Please include a license with each of your submissions.  If everything is original and made by you, I suggest using the MIT license below copied below.  If anything from a third party is included, please state the source of each asset used with link so we can track and confirm the license.
 
-This game is still very much a work in progress.  See [[Features]] for more on what we have so fare.
+Please don't submit anything made with student licenses, trial software (or pirated copies of course).
 
-[[View the Source]] (and Test Build)
-
-[Dev Blog](https://www.youtube.com/playlist?list=PLD_n_feSn9l1Ab0WZcdHNxPr5t88-ySqM)
-
-Please chime in if you have suggestions or would like to help.  Overtime we'll make it easier to join in.
-
-Don't forget to visit us on Twitch to see how the game is made: https://www.twitch.tv/hardlydifficult
+If you have questions, ask in chat or on Discord!
 
 
-Design docs:
-* Current Design Doc: https://docs.google.com/document/d/1OByq3hn8y3uXgSqt-EByhrCR8kiOKB6kbZkjbJDeF-0/edit
-* https://docs.google.com/document/d/1-CRjcGhLi2M1lGkD_b4yCGljW33xbiSbpOQlHmZlxtY/edit?usp=sharing
+How-to GIT video: https://www.dropbox.com/s/ducmblu3kj3b9x9/2017-04-26_23-18-26.mp4?dl=0
+
+
+All submissions must be made to GitHub: https://github.com/hardlydifficult/factory
+* Click 'Fork'.  This creates an area you have permissions for (e.g. https://github.com/[your name here]/submissions)
+* Click 'Create new File' and create [your twitch name]/Credits.txt.  Include the details (e.g. name/website) that you would want in the credits screen.
+* Click 'Upload files' (or use a GIT client).  Please organize in folders, etc as appropriate.  Commit directly to the master branch (the default).
+* Upload a license for the content you submit under your folder.
+* Once ready (either content or updated content), click "New Pull Request".  In the comments describe what changed (if art, maybe include a screenshot).  Please also reference the license again (e.g. "content included in the submission is available under the MIT license, see license.txt")
+
+----------
+
+
+Template:
+----------
+
+
+Copyright (c) (year) (copyright holders)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
