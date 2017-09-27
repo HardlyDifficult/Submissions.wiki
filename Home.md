@@ -15,6 +15,24 @@ All submissions must be made to GitHub: https://github.com/hardlydifficult/facto
 * Upload a license for the content you submit under your folder.
 * Once ready (either content or updated content), click "New Pull Request".  In the comments describe what changed (if art, maybe include a screenshot).  Please also reference the license again (e.g. "content included in the submission is available under the MIT license, see license.txt")
 
+
+
+
+## Checkout just your folder into Unity
+
+This works after you have created a folder for your submissions (see above).
+
+ - Create a Unity project
+ - Under Assets, create a folder <Username>
+ - In cmd prompt, under the <Username> folder:
+
+```
+git init
+git remote add [REMOTE_NAME] [GIT_URL]
+git fetch REMOTE_NAME
+git checkout REMOTE_NAME/BRANCH -- <Username>
+```
+
 ----------
 
 
