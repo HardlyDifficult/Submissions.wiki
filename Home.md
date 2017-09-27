@@ -23,8 +23,8 @@ All submissions must be made to GitHub: https://github.com/hardlydifficult/facto
 This works after you have created a folder for your submissions (see above).
 
  - Create a Unity project
- - Under Assets, create a folder <Username>
- - In cmd prompt, under the <Username> folder:
+ - Under Assets, create a folder [Username]
+ - In cmd prompt, under the [Username] folder:
 
 ```
 git init
