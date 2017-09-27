@@ -28,9 +28,9 @@ This works after you have created a folder for your submissions (see above).
 
 ```
 git init
-git remote add [REMOTE_NAME] [GIT_URL]
-git fetch REMOTE_NAME
-git checkout REMOTE_NAME/BRANCH -- [Username]
+git remote add origin https://github.com/hardlydifficult/Submissions.git
+git fetch origin
+git checkout origin/master -- [Username]
 ```
 
 ----------
